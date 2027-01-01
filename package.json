@@ -1,0 +1,9 @@
+{
+  "name": "rs-papa-online-control",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Railway-ready key verification and online control panel for ROOT PROJECT BY RS PAPA",
+  "main": "server.js",
+  "scripts": {"start": "node server.js"},
+  "engines": {"node": ">=20"}
+}
